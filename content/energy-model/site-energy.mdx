@@ -5,24 +5,24 @@ title: "Site energy"
 
 “Site Energy” is the energy purchased by the building and delivered to the site by the utility. This is the most typical energy use figure assessed when considering a site “Net-Zero” building energy balance, or the annual cost of energy for the building. The site-energy total is made up of 6 main groups: heating, cooling, hot water, lighting, electric equipment (appliances, electric vehicles, etc.), and pumps / fans.
 
-| Option | Site energy (kWh/year) | Change from As-Drawn |
-| --- | ---: | ---: |
-| Code Minimum, code-value reference | 32,970 | 12% more |
-| Moderate Envelope | 30,120 | 2% more |
-| As-Drawn | 29,400 | Reference |
-| Improved Envelope | 26,150 | 11% less |
-| Improved Mech. | 25,290 | 14% less |
-| **Phius 2024** | **20,850** | **29% less** |
+The table compares the six modeled options in kWh/year.
 
-The recommended case saves about **8,560 kWh/year** against As-Drawn, from better windows, tighter air
-sealing, fewer thermal bridges and better ventilation recovery.
+<div role="region" aria-label="Annual site energy by option" tabIndex={0} style={{ overflowX: "auto" }}>
 
-### Phius 2024 Variant breakdown
+| Option | Heating | Cooling + dehumid. | Hot water | Appliances + lights | Humidification | Total |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Code Minimum | 13,426 | 5,483 | 3,244 | 6,772 | 4,046 | 32,971 |
+| Moderate Envelope | 10,502 | 5,588 | 3,215 | 6,772 | 4,046 | 30,123 |
+| As-Drawn | 9,828 | 5,525 | 3,232 | 6,772 | 4,046 | 29,402 |
+| Improved Envelope | 7,475 | 4,847 | 3,233 | 6,772 | 3,824 | 26,151 |
+| Improved Mech. | 7,345 | 4,377 | 3,230 | 6,772 | 3,563 | 25,287 |
+| **Phius 2024** | 5,162 | 3,445 | 3,234 | 6,772 | 2,232 | **20,845** |
 
-- Heating: about **5,160 kWh/year**.
-- Cooling and dehumidification: about **3,450 kWh/year**.
-- Hot water: about **3,230 kWh/year**.
-- Appliances, cooking, lighting and plug loads: about **6,770 kWh/year**.
-- Steam humidification to **35% winter RH**: about **2,230 kWh/year**. The ERV slows winter drying
-  but cannot maintain that humidity on its own, so active humidification is included to offset the difference.
+</div>
 
+The Phius 2024 option uses about **8,560 kWh/year less** than As-Drawn. It has better windows,
+tighter air sealing, fewer thermal bridges and better ventilation recovery.
+
+The appliances and lighting column includes cooking and plug loads. Heating and cooling include their associated
+ventilation electricity. All six options model steam humidification to **35% winter RH**. The chart
+shows that load under its standard “Pumps / Fans” label.
